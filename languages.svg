@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="233.41124685298414" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="233.41124685298414" y="0" width="169.91486920616362" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="403.32611605914775" y="0" width="43.106977561557954" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="446.43309362070573" y="0" width="3.85815384085774" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="450.2912474615635" y="0" width="2.8197273595434305" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="453.11097482110694" y="0" width="2.7170714794839617" height="8" fill="#fedf5b"/>
-                    <rect mask="url(#languages-bar)" x="455.82804630059087" y="0" width="2.5647445396143635" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="458.39279084020524" y="0" width="1.607209159794792" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="233.40247671714533" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="233.40247671714533" y="0" width="169.92576879234971" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="403.32824550949505" y="0" width="43.10535787075936" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="446.43360338025445" y="0" width="3.858008875549823" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="450.2916122558043" y="0" width="2.8196214118125265" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="453.11123366761683" y="0" width="2.716969388919432" height="8" fill="#fedf5b"/>
+                    <rect mask="url(#languages-bar)" x="455.82820305653627" y="0" width="2.5646481725441928" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="458.39285122908046" y="0" width="1.607148770919608" height="8" fill="#f34b7d"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
