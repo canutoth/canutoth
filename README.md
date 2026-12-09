@@ -29,6 +29,8 @@
 
 | paper | venue | year |
 | :--- | :---: | :---: |
+| 📄 [Emotion Recognition in Agile Software Meetings: A Comparative Study of ML, DL, and Text-based LLM Approaches](https://dl.acm.org/doi/full/10.1145/3794860.3794910) | `ICSE CHASE` | **2026** |
+| 📄 [A Replication Study of Communication Style Analysis in the Linux Kernel Mailing List](https://sol.sbc.org.br/index.php/vem/article/view/46399) | `CBSoft VEM` | **2026** |
 | 📄 [Understanding developer well-being: measuring mental health and productivity in software teams](https://link.springer.com/article/10.1007/s10664-026-10830-6) | `EMSE` | **2026** |
 | 📄 [Leveraging Large Language Models for Sentiment Analysis in GitHub Pull Request Discussions](https://link.springer.com/content/pdf/10.1007/s10664-026-10868-6.pdf) | `EMSE` | **2026** |
 | 📄 [Diversity Matters: Perceived Inclusion and Discrimination by Brazilian Tech Professionals](https://sol.sbc.org.br/index.php/sbes/article/view/37014) | `SBES` | **2025** |
